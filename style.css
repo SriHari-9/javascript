@@ -1,0 +1,11 @@
+#display {
+    text-align: center;
+}
+
+#display:hover {
+    border: 2px solid black;
+    width: 70%;
+    height: 100px;
+    margin: 3em auto;
+}
+
