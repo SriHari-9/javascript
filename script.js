@@ -192,10 +192,13 @@
 
 const changeText = () => {
     let head = document.getElementById("display");
+    let clr = document.getElementById("color");
     var colors = [1, 2, 3, 4, 5, 6, 7, 8, 9, "a", "b", "c", "d", "e", "f"];
     var color = "#";
     for (var i = 0; i < 6; i++) {
         color += colors[Math.floor(Math.random() * colors.length)];
     }
+
+    clr.innerHTML = color;
     head.style.backgroundColor = color;
 }
